@@ -250,7 +250,7 @@ export type PatchCell = string | { text: string; rowspan?: number; colspan?: num
 export type PatchListItem = string | { text: string; items: PatchListItem[] };
 
 export type PatchBlock =
-  | { type: "h"; level: 1 | 2; text: string }
+  | { type: "h"; level: 0 | 1 | 2; text: string }
   | { type: "p"; text: string }
   | { type: "ul"; items: PatchListItem[] }
   /** 原文に無い補足 (訳だけでは分かりにくいところを整理した説明)。訳と区別して枠付きで出す */

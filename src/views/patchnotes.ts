@@ -46,6 +46,8 @@ function blockHtml(b: ViewBlock, s: PatchSection, noteId: string): string {
   if (b.type === "img" && b.src) return figureHtml(b, noteId);
   switch (b.type) {
     case "h":
+      // level 0 は職業見出しより上の区切り (キャラクターバランスの PvE / PvP など)
+      if (b.level === 0) return `<h3 class="pn-group">${text(b.text)}</h3>`;
       return b.level === 1 ? `<h4>${text(b.text)}</h4>` : `<h5>${text(b.text)}</h5>`;
     case "p":
       return `<p>${text(b.text)}</p>`;

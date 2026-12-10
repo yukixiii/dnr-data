@@ -3,7 +3,7 @@
   "heading_orig": "캐릭터 밸런스",
   "url": "https://patchnote.dragonnest.com/kr/198/c/3",
   "blocks": [
-    { "type": "p", "text": "キャラクターバランス (PVE)" },
+    {"type":"h","level":0,"text":"PvE の調整"},
     { "type": "h", "level": 1, "text": "一部の補正コンテンツで適用されるキャラクターの攻撃力を調整しました。" },
     {
       "type": "ul",
@@ -50,7 +50,7 @@
         "ただし、脆弱状態同士は重複不可"
       ]
     },
-    { "type": "p", "text": "キャラクターバランス (PVP)" },
+    {"type":"h","level":0,"text":"PvP の調整"},
     { "type": "h", "level": 1, "text": "シルバーハンター" },
     { "type": "h", "level": 2, "text": "サブライジング(B)" },
     { "type": "ul", "items": ["誘導矢を発射する内部の動作方式を簡略化しました。"] },
